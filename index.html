@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LICS PROD — Portfolio | LOKOSSOU Semevo Isaac Christian</title>
+<meta name="description" content="Portfolio de LICS PROD : vidéo, motion design et design graphique à Abomey-Calavi, Bénin. Découvrez les réalisations de LOKOSSOU Semevo Isaac Christian.">
+<meta property="og:title" content="LICS PROD — Portfolio de LOKOSSOU Semevo Isaac Christian">
+<meta property="og:description" content="Vidéo, motion design, design graphique et publicité à Abomey-Calavi, Bénin.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lics-create.github.io/portfolio-lics-prod/assets/p_elolam.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1b15'/%3E%3Cpath d='M18 15v34h29' stroke='%23e8b44a' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07120e; --bg2:#0b1b14; --card:#10231a; --card2:#132a20;
+  --line:rgba(255,255,255,.10); --line2:rgba(255,255,255,.16);
+  --text:#f4f7f2; --muted:#a9b8af; --soft:#cad7ce;
+  --gold:#e8b44a; --gold2:#ffd77a; --green:#1f9d68; --cream:#f6f1e4;
+  --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700;color:var(--gold);margin:0 0 18px}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:'Syne','Manrope',sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(2.1rem,4.4vw,3.7rem);font-weight:700}
+.lead{font-size:1.08rem;color:var(--soft);max-width:56ch}
+p{margin:0 0 1rem}
+.muted{color:var(--muted)}
+
+/* HEADER */
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;padding:14px 0;background:linear-gradient(to bottom,rgba(7,18,14,.92),rgba(7,18,14,.55) 70%,transparent);backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Syne',sans-serif;font-weight:800;letter-spacing:.04em;font-size:1.02rem}
+.brand-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(145deg,var(--gold),#b97d12);display:grid;place-items:center;color:#161006;font-family:'Syne';font-weight:800;font-size:1.05rem;box-shadow:0 8px 24px rgba(232,180,74,.25)}
+.brand small{display:block;font-family:'Manrope';font-weight:500;font-size:.62rem;letter-spacing:.18em;color:var(--muted);margin-top:-3px}
+.nav-links{display:flex;gap:30px;align-items:center;font-size:.93rem;font-weight:600;color:var(--soft)}
+.nav-links a{position:relative;padding:6px 0}
+.nav-links a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .25s ease}
+.nav-links a:hover:after{right:0}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line2);border-radius:999px;font-size:.83rem;font-weight:700;color:var(--text);transition:.2s}
+.nav-cta:hover{border-color:var(--gold);color:var(--gold)}
+
+/* HERO */
+.hero{position:relative;padding:150px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:70vw;height:70vw;max-width:900px;max-height:900px;right:-22vw;top:-26vw;background:radial-gradient(circle,rgba(31,157,104,.26),transparent 62%);pointer-events:none}
+.hero:after{content:"";position:absolute;width:40vw;height:40vw;left:-22vw;bottom:-16vw;background:radial-gradient(circle,rgba(232,180,74,.14),transparent 65%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;z-index:1}
+.hero h1{font-size:clamp(2.9rem,6.3vw,5.5rem);font-weight:700;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:transparent;background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#c98d24);-webkit-background-clip:text;background-clip:text}
+.hero .lead{margin-bottom:30px}
+.hero .lead strong{color:var(--text);font-weight:700}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:800;font-size:.95rem;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1b1304;box-shadow:0 12px 34px rgba(232,180,74,.24)}
+.btn.ghost{border-color:var(--line2);color:var(--text);background:rgba(255,255,255,.02)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:9px}
+.hero-tags span{font-size:.74rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:rgba(255,255,255,.02)}
+.hero-art{position:relative;height:650px}
+.art{position:absolute;margin:0;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid var(--line2);background:var(--card)}
+.art img{width:100%;height:100%;object-fit:cover}
+.art-main{right:0;top:0;width:58%;aspect-ratio:3/4.2;transform:rotate(2.2deg)}
+.art-a{left:0;top:12%;width:43%;aspect-ratio:4/5;transform:rotate(-4deg)}
+.art-b{left:8%;bottom:0;width:39%;aspect-ratio:4/5;transform:rotate(3.2deg)}
+.art-badge{position:absolute;right:1%;bottom:6%;background:var(--gold);color:#1b1304;font-weight:800;font-size:.78rem;padding:10px 16px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.35);transform:rotate(-2deg)}
+
+/* MARQUEE */
+.marquee{margin-top:58px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:16px 0;background:rgba(255,255,255,.015)}
+.marquee-track{display:flex;gap:34px;width:max-content;white-space:nowrap;animation:scroll 28s linear infinite}
+.marquee-track span{font-family:'Syne';font-weight:700;font-size:.95rem;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
+.marquee-track span i{font-style:normal;color:var(--gold);margin-left:34px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* SECTIONS */
+.section{padding:110px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px}
+.section-head p{max-width:52ch;margin:0}
+.services{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px;padding:26px 24px;min-height:200px;transition:.25s}
+.service:hover{transform:translateY(-5px);border-color:rgba(232,180,74,.45);background:linear-gradient(160deg,rgba(232,180,74,.09),rgba(255,255,255,.02))}
+.service .num{font-family:'Syne';font-weight:700;font-size:.76rem;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:36px}
+.service h3{font-size:1.32rem;margin-bottom:10px;font-weight:700}
+.service p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* WORKS */
+.works{position:relative}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:34px}
+.filter-btn{border:1px solid var(--line2);background:transparent;color:var(--soft);padding:9px 18px;border-radius:999px;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s}
+.filter-btn:hover{border-color:var(--gold);color:var(--gold)}
+.filter-btn.active{background:var(--gold);border-color:var(--gold);color:#1b1304}
+.project{border-top:1px solid var(--line);padding:46px 0 54px}
+.project[hidden]{display:none}
+.p-head{display:flex;gap:18px;align-items:flex-start;margin-bottom:26px}
+.p-num{font-family:'Syne';font-weight:700;font-size:1rem;color:var(--gold);padding-top:6px;min-width:34px}
+.p-head h3{font-size:clamp(1.55rem,2.8vw,2.25rem);font-weight:700}
+.p-meta{margin:6px 0 0;color:var(--muted);font-size:.83rem;letter-spacing:.04em}
+.p-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;align-items:start}
+.p-grid.reverse{grid-template-columns:1.1fr .9fr}
+.video-box{max-width:320px;margin:0 auto;border-radius:24px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 24px 60px rgba(0,0,0,.36)}
+.video-box video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000}
+.video-note{text-align:center;font-size:.76rem;color:var(--muted);margin-top:10px}
+.p-text{padding-top:4px}
+.p-text p{color:var(--soft);font-size:1rem}
+.p-text strong{color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:.72rem;text-transform:uppercase;letter-spacing:.11em;font-weight:700;color:var(--gold);background:rgba(232,180,74,.09);border:1px solid rgba(232,180,74,.22);border-radius:999px;padding:6px 11px}
+.masonry{columns:3 210px;column-gap:16px}
+.shot{display:block;width:100%;padding:0;margin:0 0 16px;border:0;background:transparent;cursor:zoom-in;break-inside:avoid;border-radius:16px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.shot img{width:100%;height:auto;transition:transform .4s ease}
+.shot:hover img{transform:scale(1.035)}
+.shot.wide{column-span:all;width:100%}
+.shot:after{content:"Agrandir ↗";position:absolute;right:10px;bottom:10px;background:rgba(7,18,14,.78);color:#fff;font-size:.65rem;font-weight:700;padding:5px 9px;border-radius:999px;opacity:0;transition:.25s;pointer-events:none}
+.shot:hover:after{opacity:1}
+.media-note{font-size:.78rem;color:var(--muted);margin-top:4px}
+
+/* ABOUT */
+.about{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:50px;align-items:center}
+.about-photo{border-radius:28px;overflow:hidden;border:1px solid var(--line2);max-width:360px;margin:0 auto;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.about h2{margin-bottom:20px}
+.about p{color:var(--soft)}
+.about-list{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;color:var(--soft);font-size:.92rem}
+.about-list li:before{content:"✦";color:var(--gold);margin-right:10px}
+
+/* CONTACT */
+.contact{padding:100px 0 70px}
+.contact-card{position:relative;overflow:hidden;background:linear-gradient(135deg,#113326,#0b2018 60%,#1d1808);border:1px solid var(--line2);border-radius:32px;padding:clamp(32px,6vw,72px);text-align:center}
+.contact-card:before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(232,180,74,.25),transparent 65%);top:-210px;right:-120px;pointer-events:none}
+.contact-card h2{font-size:clamp(2rem,4.7vw,4rem);margin-bottom:18px}
+.contact-card>p{max-width:54ch;margin:0 auto 26px;color:var(--soft)}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:30px}
+.contact-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;color:var(--muted);font-size:.85rem;margin:0}
+.contact-meta a{color:var(--soft);border-bottom:1px solid var(--line2)}
+.contact-meta a:hover{color:var(--gold)}
+footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.footer-brand{display:flex;align-items:center;gap:10px;font-family:'Syne';font-weight:700;letter-spacing:.04em;color:var(--soft)}
+
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(3,8,6,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(92vw,850px);max-height:86vh;width:auto;height:auto;border-radius:16px;box-shadow:0 20px 70px #000}
+.lb-close{position:absolute;top:20px;right:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.08);color:#fff;font-size:1.2rem;cursor:pointer}
+.lb-close:hover{background:var(--gold);color:#111}
+.lb-cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:var(--soft);font-size:.86rem;padding:0 20px}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .hero-art{height:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:start}
+  .art{position:static;width:auto;transform:none!important}
+  .art-main{grid-row:span 2;aspect-ratio:3/4.2}
+  .art-a,.art-b{aspect-ratio:4/5}
+  .art-b{display:none}
+  .art-badge{display:none}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .section-head{display:block}
+  .section-head p{margin-top:14px}
+  .p-grid,.p-grid.reverse{grid-template-columns:1fr;gap:24px}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .about-photo{max-width:290px}
+}
+@media(max-width:700px){
+  .nav-links{display:none}
+  .hero{padding-top:120px}
+  .hero h1{font-size:clamp(2.55rem,12vw,4rem)}
+  .services-grid{grid-template-columns:1fr}
+  .service{min-height:auto}
+  .service .num{margin-bottom:20px}
+  .section{padding:80px 0}
+  .about-list{grid-template-columns:1fr}
+  .hero-art{grid-template-columns:1fr 1fr}
+  .masonry{columns:2 150px;column-gap:10px}
+  .shot{margin-bottom:10px;border-radius:12px}
+  .p-head{gap:8px}
+  .video-box{max-width:260px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#accueil" class="brand" aria-label="LICS PROD — accueil">
+      <span class="brand-mark">L</span>
+      <span>LICS PROD<small>VIDÉO · DESIGN · PUB</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="assets/portfolio-lics-prod.pdf" download>Télécharger le portfolio ↓</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">LICS PROD · Portfolio 2026</p>
+      <h1>Des images qui <em>marquent</em>, des idées qui prennent vie.</h1>
+      <p class="lead">Je suis <strong>LOKOSSOU Semevo Isaac Christian</strong>, monteur vidéo, motion designer et créateur de publicités. Avec <strong>LICS PROD</strong>, je transforme vos événements, marques et idées en vidéos, affiches et identités visuelles fortes.</p>
+      <div class="hero-actions">
+        <a class="btn gold" href="#realisations">Voir mes réalisations</a>
+        <a class="btn ghost" href="https://wa.me/2290199761232?text=Bonjour%20Christian%2C%20je%20souhaite%20parler%20d%27un%20projet." target="_blank" rel="noopener">Discuter sur WhatsApp</a>
+      </div>
+      <div class="hero-tags" aria-label="Spécialités">
+        <span>Vidéo</span><span>Motion design</span><span>Design graphique</span><span>Publicité</span>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Aperçu de réalisations">
+      <figure class="art art-main"><img src="assets/p_portrait.jpg" alt="Christian Lokossou, fondateur de LICS PROD"></figure>
+      <figure class="art art-a"><img src="assets/p_elolam.jpg" alt="Affiche EL-OLAM 2027"></figure>
+      <figure class="art art-b"><img src="assets/p_cadeau.jpg" alt="Affiche Le Cadeau"></figure>
+      <span class="art-badge">Abomey-Calavi, Bénin</span>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Montage vidéo <i>✦</i></span><span>Motion design <i>✦</i></span><span>Design d’affiches <i>✦</i></span><span>Publicité <i>✦</i></span><span>Community management <i>✦</i></span><span>Création de sites web <i>✦</i></span>
+      <span>Montage vidéo <i>✦</i></span><span>Motion design <i>✦</i></span><span>Design d’affiches <i>✦</i></span><span>Publicité <i>✦</i></span><span>Community management <i>✦</i></span><span>Création de sites web <i>✦</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Ce que je fais</p>
+        <h2>Des idées claires,<br>des images fortes.</h2>
+      </div>
+      <p class="muted">De la première idée à la diffusion, je prends en charge la création de vos supports visuels et vidéo pour les réseaux sociaux et les événements.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service"><span class="num">01</span><h3>Montage vidéo</h3><p>Vidéos courtes en format vertical : rythme, voix off, sous-titres et habillage pensés pour capter l’attention.</p></article>
+      <article class="service"><span class="num">02</span><h3>Motion design</h3><p>Titres animés, transitions et visuels dynamiques pour donner du mouvement à vos messages.</p></article>
+      <article class="service"><span class="num">03</span><h3>Vidéos de publicité</h3><p>Publicités courtes et accrocheuses pour promouvoir une activité, un service ou un événement.</p></article>
+      <article class="service"><span class="num">04</span><h3>Design d’affiches</h3><p>Affiches, programmes, bannières et déclinaisons pour réseaux sociaux et supports imprimés.</p></article>
+      <article class="service"><span class="num">05</span><h3>Community management</h3><p>Promotion en ligne, communication avec le public et animation de vos plateformes.</p></article>
+      <article class="service"><span class="num">06</span><h3>Publicité &amp; web</h3><p>Campagnes Facebook et Google Ads, et création de pages et petits sites web pour présenter votre activité.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- RÉALISATIONS -->
+<section class="section works" id="realisations">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Sélection</p>
+        <h2>Réalisations</h2>
+      </div>
+      <p class="muted">Vidéos, affiches et identités visuelles réalisées pour des événements, des marques et des projets personnels.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtrer les réalisations">
+      <button class="filter-btn active" type="button" data-filter="all">Tout</button>
+      <button class="filter-btn" type="button" data-filter="video">Vidéos</button>
+      <button class="filter-btn" type="button" data-filter="event">Événements</button>
+      <button class="filter-btn" type="button" data-filter="design">Design &amp; identité</button>
+    </div>
+
+    <div class="projects">
+
+      <article class="project" data-cat="video">
+        <header class="p-head">
+          <span class="p-num">01</span>
+          <div><h3>Présentation de mes services</h3><p class="p-meta">Vidéo de présentation · 87 s · 720 × 1280 · 2026</p></div>
+        </header>
+        <div class="p-grid">
+          <div>
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="assets/poster_presentation.jpg" aria-label="Vidéo de présentation LICS PROD">
+                <source src="assets/presentation.mp4" type="video/mp4">
+                Votre navigateur ne lit pas les vidéos.
+              </video>
+            </div>
+            <p class="video-note">Cliquez sur ▶ pour lire la vidéo</p>
+          </div>
+          <div class="p-text">
+            <p><strong>Le projet.</strong> Une vidéo de présentation de mon studio LICS PROD et de mes services, pensée pour les réseaux sociaux en format vertical. J’ai écrit le scénario, tourné, monté et animé les titres, enregistré la voix off et choisi la musique. Le montage alterne le visage du créateur, les titres animés et les affiches d’événements que j’ai réalisées.</p>
+            <p><strong>Ce que cela démontre.</strong> Raconter une activité en moins d’une minute et demie : accroche, rythme, texte animé, voix off, cohérence graphique sur toute la vidéo.</p>
+            <div class="tags"><span>Montage</span><span>Motion design</span><span>Voix off</span><span>Scénario</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="video">
+        <header class="p-head">
+          <span class="p-num">02</span>
+          <div><h3>Lancement de Lochrist_1</h3><p class="p-meta">Vidéo de lancement · 45,5 s · 1080 × 1920 · 2026</p></div>
+        </header>
+        <div class="p-grid reverse">
+          <div class="p-text">
+            <p><strong>Le projet.</strong> Film de lancement de Lochrist_1, mon média consacré à la technologie, l’intelligence artificielle, les affaires, l’actualité, le cinéma et l’humour. Six rubriques présentées en images, une carte des communautés Bénin – Brésil – Congo, un appel à s’abonner et une identité sonore et visuelle complète.</p>
+            <p><strong>Ce que cela démontre.</strong> Direction artistique et motion design de A à Z : construction des scènes, transitions, voix off, musique électronique, sous-titres intégrés et déclinaison en anglais et en portugais.</p>
+            <div class="tags"><span>Direction artistique</span><span>Motion design</span><span>Sous-titres</span></div>
+            <p class="media-note" style="margin-top:22px">Storyboard — huit plans extraits de la vidéo finale :</p>
+            <button class="shot wide" type="button" aria-label="Agrandir le storyboard de Lochrist_1">
+              <img src="assets/p_lochrist_storyboard.jpg" alt="Storyboard de la vidéo de lancement de Lochrist_1" loading="lazy">
+            </button>
+          </div>
+          <div>
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="assets/poster_lochrist.jpg" aria-label="Vidéo de lancement de Lochrist_1">
+                <source src="assets/lochrist.mp4" type="video/mp4">
+                Votre navigateur ne lit pas les vidéos.
+              </video>
+            </div>
+            <p class="video-note">Cliquez sur ▶ pour lire la vidéo</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="event">
+        <header class="p-head">
+          <span class="p-num">03</span>
+          <div><h3>FESTIFA 8 — Festival International des Familles</h3><p class="p-meta">Affiches et visuels animés · Édition 8 · 10 – 13 décembre 2026</p></div>
+        </header>
+        <p class="p-text" style="max-width:88ch"><strong>Le projet.</strong> Pour l’édition 8 du FESTIFA, j’ai travaillé les supports du festival autour de la famille : visuel d’ouverture, affiche de la soirée gala, affiche de la tombola et mise en images d’événements. Chaque affiche a été repensée en format vertical animé pour Facebook et WhatsApp.</p>
+        <div class="masonry" style="margin-top:22px">
+          <button class="shot" type="button" aria-label="Agrandir : FESTIFA 8, promo d’ouverture"><img src="assets/p_festifa_promo.jpg" alt="FESTIFA 8 — promo d’ouverture" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : FESTIFA 8, soirée gala"><img src="assets/p_festifa_gala.jpg" alt="FESTIFA 8 — soirée gala" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : FESTIFA 8, tombola"><img src="assets/p_festifa_tombola.jpg" alt="FESTIFA 8 — tombola" loading="lazy"></button>
+        </div>
+        <p class="media-note" style="margin-top:12px">Décliner une même charte sur plusieurs supports, hiérarchiser l’information et l’adapter au mobile.</p>
+      </article>
+
+      <article class="project" data-cat="event">
+        <header class="p-head">
+          <span class="p-num">04</span>
+          <div><h3>Excellence Summit &amp; Cross Over 2026</h3><p class="p-meta">Affiches, programmes et titres animés · 2026</p></div>
+        </header>
+        <p class="p-text" style="max-width:88ch"><strong>Excellence Summit.</strong> 1re convention de Houen Ministries International, du 1er au 6 décembre 2026 : affiches, programme, visuels des invités d’honneur et leurs déclinaisons animées.<br><strong>Cross Over 2026.</strong> Veillée du 31 décembre 2026 pour la Cité d’Excellence : identité du soir, titre animé, date, horaire et compte à rebours.</p>
+        <div class="masonry" style="margin-top:22px">
+          <button class="shot" type="button" aria-label="Agrandir : Excellence Summit, programme"><img src="assets/p_excellence_invites.jpg" alt="Excellence Summit — programme de la convention" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : Excellence Summit, invités d’honneur"><img src="assets/p_excellence_speakers.jpg" alt="Excellence Summit — invités d’honneur" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : Cross Over 2026, titre"><img src="assets/p_crossover_titre.jpg" alt="Cross Over 2026 — titre animé" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : Cross Over 2026, date et compte à rebours"><img src="assets/p_crossover_date.jpg" alt="Cross Over 2026 — date et compte à rebours" loading="lazy"></button>
+        </div>
+      </article>
+
+      <article class="project" data-cat="design">
+        <header class="p-head">
+          <span class="p-num">05</span>
+          <div><h3>EL-OLAM 2027 &amp; « Le Cadeau »</h3><p class="p-meta">Design graphique · affiches · 2026 – 2027</p></div>
+        </header>
+        <p class="p-text" style="max-width:88ch"><strong>EL-OLAM 2027.</strong> Fête du théâtre EL-OLAM « Les Anges » de Covè, 11e édition, les 1er et 2 janvier 2027 au Palais Royal d’Agonlin : une affiche complète (date, lieu, tarifs, programme) déclinée en quatre harmonies colorées.<br><strong>« Le Cadeau ».</strong> Affiche teaser de mon mini-film de Noël : portrait, typographie et accroche.</p>
+        <div class="masonry" style="margin-top:22px">
+          <button class="shot" type="button" aria-label="Agrandir : EL-OLAM 2027, version or et bleu nuit"><img src="assets/p_elolam.jpg" alt="EL-OLAM 2027 — version or et bleu nuit" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : EL-OLAM 2027, version bordeaux"><img src="assets/p_elolam_bordeaux.jpg" alt="EL-OLAM 2027 — version bordeaux et or" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : affiche Le Cadeau"><img src="assets/p_cadeau.jpg" alt="Affiche Le Cadeau" loading="lazy"></button>
+        </div>
+      </article>
+
+      <article class="project" data-cat="design">
+        <header class="p-head">
+          <span class="p-num">06</span>
+          <div><h3>Identité visuelle &amp; réseaux sociaux</h3><p class="p-meta">Logo, stories et supports de communication · 2026</p></div>
+        </header>
+        <p class="p-text" style="max-width:88ch">Logo LICS PROD, six stories Instagram de lancement de Lochrist_1, visuels d’annonce et bannières pour les réseaux : une identité cohérente déclinée sur tous les supports.</p>
+        <div class="masonry" style="margin-top:22px">
+          <button class="shot" type="button" aria-label="Agrandir : logo LICS PROD"><img src="assets/p_logo_color.jpg" alt="Logo LICS PROD" loading="lazy" style="background:#0a0a0a"></button>
+          <button class="shot" type="button" aria-label="Agrandir : visuel Événements"><img src="assets/p_evenements.jpg" alt="Visuel Événements — mise en valeur" loading="lazy"></button>
+          <button class="shot" type="button" aria-label="Agrandir : carte de contact LICS PROD"><img src="assets/p_contact.jpg" alt="Carte de contact LICS PROD" loading="lazy"></button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section class="section about" id="apropos">
+  <div class="wrap about-grid">
+    <figure class="about-photo"><img src="assets/p_portrait.jpg" alt="LOKOSSOU Semevo Isaac Christian" loading="lazy"></figure>
+    <div>
+      <p class="eyebrow">À propos</p>
+      <h2>Créatif, autodidacte<br>et passionné par l’image.</h2>
+      <p>Je m’appelle <strong>LOKOSSOU Semevo Isaac Christian</strong>. Étudiant en Licence 2 de Physique-Chimie à l’Université d’Abomey-Calavi, je crée sous le nom <strong>LICS PROD</strong> des vidéos, des affiches et des identités visuelles pour les événements, les marques et les réseaux sociaux.</p>
+      <p>J’ai appris le montage vidéo, le design graphique et la création de sites web en autodidacte. J’ai également encadré des élèves de lycée en physique de 2021 à 2025 et travaillé comme électricien de 2020 à 2025 : rigueur, patience et sens du concret m’accompagnent dans chaque projet.</p>
+      <ul class="about-list">
+        <li>Montage vidéo mobile</li><li>Motion design</li>
+        <li>Design graphique</li><li>Création de sites web</li>
+        <li>Community management</li><li>Publicité en ligne</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="eyebrow" style="margin-bottom:14px">Contact</p>
+      <h2>Un projet en tête ?<br>Écrivons-le en images.</h2>
+      <p>Vous organisez un événement, vous lancez une activité ou vous voulez donner plus d’impact à vos réseaux ? Parlons-en.</p>
+      <div class="contact-actions">
+        <a class="btn gold" href="https://wa.me/2290199761232?text=Bonjour%20Christian%2C%20je%20souhaite%20parler%20d%27un%20projet." target="_blank" rel="noopener">WhatsApp — +229 01 99 76 12 32</a>
+        <a class="btn ghost" href="mailto:lokossousichristian@gmail.com">M’envoyer un e-mail</a>
+      </div>
+      <p class="contact-meta">
+        <span>+229 01 49 73 76 78</span>
+        <span>Abomey-Calavi, Bénin</span>
+        <a href="https://www.instagram.com/lochrist_1/" target="_blank" rel="noopener">Instagram @Lochrist_1</a>
+        <a href="assets/portfolio-lics-prod.pdf" download>Portfolio PDF ↓</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><span class="brand-mark" style="width:28px;height:28px;border-radius:9px;font-size:.85rem">L</span> LICS PROD</div>
+    <div>© 2026 LOKOSSOU Semevo Isaac Christian · Production audiovisuelle &amp; création graphique</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu de l’image">
+  <button class="lb-close" type="button" aria-label="Fermer">✕</button>
+  <img id="lb-img" src="" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+</div>
+
+<script>
+(function(){
+  // Filtres
+  var btns = document.querySelectorAll('.filter-btn');
+  var projects = document.querySelectorAll('.project');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      var f = b.getAttribute('data-filter');
+      projects.forEach(function(p){
+        p.hidden = !(f === 'all' || p.getAttribute('data-cat') === f);
+      });
+    });
+  });
+
+  // Lecture unique des vidéos
+  var vids = document.querySelectorAll('video');
+  vids.forEach(function(v){
+    v.addEventListener('play', function(){
+      vids.forEach(function(o){ if(o !== v && !o.paused) o.pause(); });
+    });
+  });
+
+  // Lightbox
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  document.querySelectorAll('.shot').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var img = btn.querySelector('img');
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = img.alt;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  function closeLb(){ lb.classList.remove('open'); lbImg.src=''; document.body.style.overflow=''; }
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+  lb.querySelector('.lb-close').addEventListener('click', closeLb);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLb(); });
+})();
+</script>
+</body>
+</html>
