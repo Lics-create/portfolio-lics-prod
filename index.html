@@ -187,6 +187,28 @@ footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);f
   .p-head{gap:8px}
   .video-box{max-width:260px}
 }
+
+/* PARCOURS */
+.parcours{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
+.path-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.col-title{font-family:'Manrope',sans-serif;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);margin:0 0 20px}
+.timeline{position:relative;margin:0;padding:0 0 0 22px;border-left:1px solid var(--line2)}
+.timeline-item{position:relative;padding:0 0 25px 22px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item:before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(232,180,74,.15)}
+.timeline-item .when{display:block;margin-bottom:4px;font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:var(--gold)}
+.timeline-item h3{font-size:1.07rem;margin-bottom:4px;line-height:1.2}
+.timeline-item p{color:var(--muted);font-size:.9rem;margin:0}
+.other-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.other-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;transition:transform .2s,border-color .2s}
+.other-card:hover{transform:translateY(-4px);border-color:rgba(232,180,74,.45)}
+.other-card .ic{font-size:1.35rem;line-height:1;margin-bottom:8px;display:block}
+.other-card h3{font-family:'Manrope',sans-serif;font-weight:800;font-size:.96rem;letter-spacing:0;line-height:1.25;margin:0 0 4px}
+.other-card p{font-size:.8rem;line-height:1.55;color:var(--muted);margin:0}
+.other-note{margin:14px 0 0;padding:12px 15px;border-left:2px solid var(--gold);background:rgba(232,180,74,.06);border-radius:0 10px 10px 0;color:var(--muted);font-size:.78rem;line-height:1.55}
+@media(max-width:900px){.path-grid{grid-template-columns:1fr;gap:38px}}
+@media(max-width:560px){.other-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -200,6 +222,7 @@ footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);f
     <nav class="nav-links" aria-label="Navigation principale">
       <a href="#services">Services</a>
       <a href="#realisations">Réalisations</a>
+      <a href="#parcours">Parcours</a>
       <a href="#apropos">À propos</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -406,6 +429,40 @@ footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);f
 </section>
 
 <!-- CONTACT -->
+<section class="section parcours" id="parcours">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Parcours</p><h2>Des sciences à l’image,<br>un parcours pluriel.</h2></div>
+      <p>Mon parcours mêle formation scientifique, expériences de terrain et création numérique. Chaque étape nourrit ma façon de raconter les projets.</p>
+    </div>
+    <div class="path-grid">
+      <div>
+        <h3 class="col-title">Formation &amp; expériences</h3>
+        <div class="timeline">
+          <div class="timeline-item"><span class="when">2025</span><h3>Baccalauréat</h3><p>CEG1-Cové — baccalauréat obtenu en 2025.</p></div>
+          <div class="timeline-item"><span class="when">2025 — aujourd’hui</span><h3>Licence de Physique-Chimie</h3><p>Parcours universitaire en physique-chimie, avec intérêt pour les sciences et la technologie.</p></div>
+          <div class="timeline-item"><span class="when">2020 — 2025</span><h3>Électricité &amp; énergie solaire</h3><p>Expériences pratiques en électricité, bâtiment, installation solaire et antenne parabolique.</p></div>
+          <div class="timeline-item"><span class="when">2021 — 2025</span><h3>Encadrement scolaire</h3><p>J’ai encadré des élèves de lycée en physique.</p></div>
+          <div class="timeline-item"><span class="when">En continu</span><h3>Création numérique</h3><p>Montage vidéo, design graphique, motion design et création de sites web, appris en autodidacte.</p></div>
+          <div class="timeline-item"><span class="when">Engagement</span><h3>Activités culturelles</h3><p>Organisation et participation à des activités artistiques et événementielles.</p></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="col-title">Autres expériences &amp; projets</h3>
+        <div class="other-grid">
+          <article class="other-card"><span class="ic">⚡</span><h3>Installation solaire</h3><p>Expérience pratique en installation et mise en place de solutions solaires.</p></article>
+          <article class="other-card"><span class="ic">📡</span><h3>Antenne parabolique</h3><p>Installation et réglage d’antennes paraboliques.</p></article>
+          <article class="other-card"><span class="ic">🧼</span><h3>Production de savons</h3><p>Expérience en production de savons liquides et solides.</p></article>
+          <article class="other-card"><span class="ic">♻️</span><h3>Sacs biodégradables</h3><p>Formation attestée en fabrication de sacs biodégradables.</p></article>
+          <article class="other-card"><span class="ic">⚡</span><h3>Hackathon Fastien</h3><p>Projet en équipe : production d’électricité à partir d’huile de vidange. Contribution à la documentation et à la rédaction.</p></article>
+          <article class="other-card"><span class="ic">🏍️</span><h3>SolarBike</h3><p>Concept de mobilité électrique intégrant l’énergie solaire.</p></article>
+        </div>
+        <p class="other-note"><strong>À noter :</strong> cette section complète mon parcours — expériences pratiques, formations et projet conceptuel — et reste distincte des réalisations LICS PROD présentées plus haut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-card">
@@ -420,6 +477,8 @@ footer{padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted);f
         <span>+229 01 49 73 76 78</span>
         <span>Abomey-Calavi, Bénin</span>
         <a href="https://www.instagram.com/lochrist_1/" target="_blank" rel="noopener">Instagram @Lochrist_1</a>
+        <a href="https://www.linkedin.com/in/isaac-christian-lokossou-a5a1a1414" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/LOKOSSOUIC_1" target="_blank" rel="noopener">X</a>
         <a href="assets/portfolio-lics-prod.pdf" download>Portfolio PDF ↓</a>
       </p>
     </div>
